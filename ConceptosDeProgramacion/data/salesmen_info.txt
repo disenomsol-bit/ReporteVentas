@@ -1,0 +1,3 @@
+CC;1001;Camila;Rodríguez
+CC;1002;Laura;Tapia
+CC;1003;Mateo;Martínez

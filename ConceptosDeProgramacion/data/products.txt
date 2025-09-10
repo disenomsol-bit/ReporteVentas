@@ -1,0 +1,5 @@
+1;Collar_1;8995
+2;Cama_2;5994
+3;Cama_3;4636
+4;Rascador_4;6028
+5;Juguete_5;5421
